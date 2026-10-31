@@ -43,22 +43,10 @@ const PROJECTS: ProjectEntry[] = [
     stack: "Godot, Cloudflare R2, GitHub Actions",
   },
   {
-    title: "Crowd Control",
-    description: "jackbox-style party survival game for web & roblox 📲",
-    link: "https://devpost.com/software/crowd-control-xci8fu",
-    stack: "Luau, Roblox Studio, Node.js, TypeScript, PostgreSQL, Auth0",
-  },
-  {
     title: "Streaks Across the Canvas",
     description: "multiplayer drawing game on Roblox (100k+ visits!) 🖍️",
     link: "https://www.roblox.com/games/6460041062/become-a-crayon",
     stack: "Luau, Roblox Studio, MongoDB, HTTP/REST",
-  },
-  {
-    title: "The World Beyond Us",
-    description: "immersive puzzle game about a lost robot 🤖",
-    link: "https://github.com/andy-jpeg/osc_minihack25/",
-    stack: "Luau, Roblox Studio, HTTP/REST",
   },
 ];
 
