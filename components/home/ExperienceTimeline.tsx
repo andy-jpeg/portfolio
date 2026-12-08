@@ -86,9 +86,9 @@ export function ExperienceTimeline() {
               )}
             </div>
 
-            <div className={isLast ? "flex-1 pb-2" : "flex-1 pb-10"}>
-              <div className="flex items-baseline justify-between gap-x-4">
-                <h3 className="min-w-0 truncate text-2xl tracking-tight text-black">
+            <div className={isLast ? "min-w-0 flex-1 pb-2" : "min-w-0 flex-1 pb-10"}>
+              <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                <h3 className="text-2xl tracking-tight text-black">
                   {entry.title}
                 </h3>
                 <Badge
