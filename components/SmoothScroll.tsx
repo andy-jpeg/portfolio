@@ -59,6 +59,9 @@ export function SmoothScroll({ children }: { children: ReactNode }) {
         duration: 1.2,
         easing: easeOutExpo,
         smoothWheel: true,
+        // <html> is h-full, so its size never changes and Lenis's resize observer
+        // misses a short page -> long page navigation (scroll stuck at 0). Read live instead.
+        naiveDimensions: true,
       }}
     >
       {children}
