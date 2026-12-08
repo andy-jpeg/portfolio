@@ -13,6 +13,7 @@ type ThemedPage = {
 const THEMED_PAGES: ThemedPage[] = [
   { label: "home", href: "/" },
   { label: "father 2", href: "/father2" },
+  { label: "parentheses", href: "/parentheses" },
 ];
 
 export function ThemeSwitcher() {

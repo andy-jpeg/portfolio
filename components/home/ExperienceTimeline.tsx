@@ -13,7 +13,7 @@ type ExperienceEntry = {
 
 // TODO: swap in more entries here as your history grows — order is
 // most-recent-first.
-const EXPERIENCE: ExperienceEntry[] = [
+export const EXPERIENCE: ExperienceEntry[] = [
   {
     title: "Product Management Intern",
     company: "Develop for Good",

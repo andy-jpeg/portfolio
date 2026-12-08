@@ -16,7 +16,7 @@ type ProjectEntry = {
 
 // TODO: swap in more entries here as your history grows — order is
 // most-recent-first.
-const PROJECTS: ProjectEntry[] = [
+export const PROJECTS: ProjectEntry[] = [
   {
     title: "Stagehand",
     description:
@@ -27,7 +27,7 @@ const PROJECTS: ProjectEntry[] = [
   {
     title: "Libre3D",
     description: "visual 3d element builder for creators 🎨",
-    link: "https://emilyapel.com/projects/1785288163186",
+    link: "https://libre3d.emilyapel.com",
     stack: "React, TypeScript, AWS S3, Three.js, WebGL, Vite",
   },
   {
